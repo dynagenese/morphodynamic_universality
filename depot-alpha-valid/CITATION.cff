@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+authors:
+  - family-names: "ROYER"
+    given-names: "Patrick"
+    affiliation: "ndépendant (Dynagénèse)"
+    email: "dynagenese@gmail.com"
+title: "Morphodynamic Universality – Discovery and Validation of the Meta‑Constant α_dyn = 2.427"
+version: "1.0.0"
+doi: ""                     # Zenodo remplira ce champ après le dépôt
+date-released: 2025-09-26
+keywords:
+  - morphodynamic universality
+  - α_dyn
+  - Feigenbaum constant
+  - percolation
+  - logistic map
+  - blind statistical analysis
+license: "MIT"
+url: "https://github.com/votre-compte/morphodynamic_universality"

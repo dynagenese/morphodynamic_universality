@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "title": "Morphodynamic Universality – Discovery and Validation of the Meta‑Constant α_dyn = 2.427",
+    "upload_type": "publication",
+    "description": "<p>This repository contains the full reproducible workflow (data, code, manuscript) for the discovery of a new meta‑constant α_dyn = 2.427 that appears in several critical physical systems.</p>",
+    "creators": [
+      {
+        "name": "ROYER, Patrick",
+        "affiliation": "Independent researcher (Dynagénèse)",
+        "orcid": "0009-0009-4149-2834"
+      }
+    ],
+    "access_right": "open",
+    "license": "MIT, DEL",
+    "keywords": [
+      "morphodynamic universality",
+      "meta‑constant",
+      "Feigenbaum",
+      "percolation",
+      "logistic map",
+      "blind analysis"
+    ],
+    "communities": [
+      { "identifier": "physics" }
+    ],
+    "notes": "All code is Python 3.8+, data are provided as CSV, and the manuscript is in LaTeX."
+  }
+}
